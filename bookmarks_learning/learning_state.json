@@ -1,0 +1,768 @@
+{
+  "categories": {
+    "Programming": {
+      "name": "Programming",
+      "description": "Programming and development resources",
+      "keywords": [
+        "github",
+        "gitlab",
+        "stackoverflow",
+        "python",
+        "javascript",
+        "react",
+        "docker",
+        "aws",
+        "linux"
+      ],
+      "examples": [
+        {
+          "title": ">baldurk/renderdoc · GitHub</A>",
+          "url": "https://github.com/baldurk/renderdoc",
+          "date": "1426130759"
+        },
+        {
+          "title": ">CRYTEK-CRYENGINE/CRYENGINE: CRYENGINE source code",
+          "url": "https://github.com/CRYTEK-CRYENGINE/CRYENGINE",
+          "date": "1464110279"
+        },
+        {
+          "title": ">Code Style Guidelines · WhisperSystems/Signal-And",
+          "url": "https://github.com/WhisperSystems/Signal-Android/wiki/Code-Style-Guidelines#comments",
+          "date": "1449017603"
+        },
+        {
+          "title": ">Home · thecodepath/android_guides Wiki · GitHub</",
+          "url": "https://github.com/thecodepath/android_guides/wiki",
+          "date": "1382945414"
+        },
+        {
+          "title": ">string fields in a C struct, how to work with? - ",
+          "url": "http://stackoverflow.com/questions/10162152/string-fields-in-a-c-struct-how-to-work-with",
+          "date": "1369118548"
+        },
+        {
+          "title": ">Awesome C/C++</A>",
+          "url": "https://fffaraz.github.io/awesome-cpp/#asynchronous-event-loop",
+          "date": "1426991890"
+        },
+        {
+          "title": ">16 Best Linux Desktop Customization # 3 - Tux-pla",
+          "url": "http://www.stumbleupon.com/su/2z9gX9/:1fii@gRXO:EyqV8U1Z/www.tux-planet.fr/16-best-linux-desktop-customization-3/",
+          "date": "1356665645"
+        },
+        {
+          "title": ">Software optimization resources. C++ and assembly",
+          "url": "http://www.agner.org/optimize/",
+          "date": "1482729385"
+        },
+        {
+          "title": ">string fields in a C struct, how to work with? - ",
+          "url": "http://stackoverflow.com/questions/10162152/string-fields-in-a-c-struct-how-to-work-with",
+          "date": "1776301544"
+        },
+        {
+          "title": ">16 Best Linux Desktop Customization # 3 - Tux-pla",
+          "url": "http://www.stumbleupon.com/su/2z9gX9/:1fii@gRXO:EyqV8U1Z/www.tux-planet.fr/16-best-linux-desktop-customization-3/",
+          "date": "1776301544"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": null,
+      "children": [
+        "Web Development",
+        "DevOps",
+        "Languages"
+      ]
+    },
+    "Web Development": {
+      "name": "Web Development",
+      "description": "Web development specific resources",
+      "keywords": [
+        "react",
+        "vue",
+        "angular",
+        "frontend",
+        "backend",
+        "api",
+        "css",
+        "html",
+        "movie",
+        "anime"
+      ],
+      "examples": [
+        {
+          "title": ">Dashboard - Patient Portal</A>",
+          "url": "https://www.nextmd.com/ud2/Messages/AccountSummaryNew.aspx",
+          "date": "1775764097"
+        },
+        {
+          "title": ">L.A. Care Connect</A>",
+          "url": "https://members.lacare.org/v3app/publicservice/loginv1/login.aspx?bc=2cf19b9a-daa3-4274-a7f8-23c28f60f1df&serviceid=ee09a857-f4d5-4f53-bebe-0dfbfaaee332",
+          "date": "1775764097"
+        },
+        {
+          "title": ">Scorpion EXO-R1 Air Helmet - Solid - RevZilla</A>",
+          "url": "https://www.revzilla.com/motorcycle/scorpion-exo-r1-air-helmet-solid",
+          "date": "1775764097"
+        },
+        {
+          "title": ">REV&#39;IT! Seesoft Back Protector Insert - RevZi",
+          "url": "https://www.revzilla.com/motorcycle/revit-seesoft-back-protector-insert?sku_id=868989",
+          "date": "1775764097"
+        },
+        {
+          "title": ">REV&#39;IT! Trench GTX Jacket - RevZilla</A>",
+          "url": "https://www.revzilla.com/motorcycle/revit-trench-gtx-jacket?sku_id=1316426",
+          "date": "1775764097"
+        },
+        {
+          "title": ">MYiClubOnline</A>",
+          "url": "https://www.myiclubonline.com/iclub/members",
+          "date": "1549059881"
+        },
+        {
+          "title": ">My Account Home | My Account | SoCalGas</A>",
+          "url": "https://myaccount.socalgas.com/myAccount/faces/oracle/webcenter/portalapp/pages/myaccount/myAccountHome.jspx?_afrLoop=54097714207168434&_adf.ctrl-state=88b6f7vuo_12",
+          "date": "1476993950"
+        },
+        {
+          "title": ">TurboTax Sucks Ass</A>",
+          "url": "https://www.turbotaxsucksass.com/",
+          "date": "1474858293"
+        },
+        {
+          "title": ">MYiClubOnline</A>",
+          "url": "https://www.myiclubonline.com/iclub/members",
+          "date": "1593486935"
+        },
+        {
+          "title": ">Related Products 1/2 Ounce Touch Up | AutomotiveT",
+          "url": "http://www.automotivetouchup.com/touch-up-paint/related-touch-up-half-oz",
+          "date": "1775677461"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": "Programming",
+      "children": []
+    },
+    "DevOps": {
+      "name": "DevOps",
+      "description": "DevOps and infrastructure",
+      "keywords": [
+        "docker",
+        "kubernetes",
+        "ci/cd",
+        "jenkins",
+        "terraform",
+        "ansible"
+      ],
+      "examples": [],
+      "confidence": 0.0,
+      "parent": "Programming",
+      "children": []
+    },
+    "Languages": {
+      "name": "Languages",
+      "description": "Programming languages",
+      "keywords": [
+        "python",
+        "javascript",
+        "typescript",
+        "rust",
+        "go",
+        "java",
+        "anime",
+        "archery"
+      ],
+      "examples": [
+        {
+          "title": ">Initial D Stickers Decal Pack Anime JDM Tofu Shop",
+          "url": "https://www.etsy.com/listing/798128887/initial-d-stickers-decal-pack-anime-jdm?gpla=1&gao=1&&utm_source=google&utm_medium=cpc&utm_campaign=shopping_us_c-paper_and_party_supplies-paper-stickers_labels_and_tags-bumper_stickers&utm_custom1=_k_CjwKCAjwruSHBhAtEiwA_qCpphlUyk18t3nJOyI0L5U5S4s-Hju87HKBJnfOsPtZ46dPAqOPNYnRsxoC3jMQAvD_BwE_k_&utm_content=go_12559941772_118715531759_506949770299_pla-316808249018_c__798128887_450702946&utm_custom2=12559941772&gclid=CjwKCAjwruSHBhAtEiwA_qCpphlUyk18t3nJOyI0L5U5S4s-Hju87HKBJnfOsPtZ46dPAqOPNYnRsxoC3jMQAvD_BwE",
+          "date": "1775764097"
+        },
+        {
+          "title": ">https://billpay.riversideca.gov/iwr/accounts/acco",
+          "url": "https://billpay.riversideca.gov/iwr/accounts/accountDetails.seam?cid=64463&rvn=8",
+          "date": "1442870946"
+        },
+        {
+          "title": ">Check for Recalls: Vehicle, Car Seat, Tire, Equip",
+          "url": "https://www.nhtsa.gov/recalls",
+          "date": "1775677461"
+        },
+        {
+          "title": ">Discohook</A>",
+          "url": "https://discohook.org/?data=eyJtZXNzYWdlcyI6W3siZGF0YSI6eyJjb250ZW50IjoiUGxlYXNlIHJlYWQiLCJlbWJlZHMiOlt7InRpdGxlIjoiWVAgQ29uZmVyZW5jZSIsImRlc2NyaXB0aW9uIjoiSGkgZXZlcnlvbmUgaGVyZSBpcyB0aGUgc2NoZWR1bGUgZm9yIHRoZSB5cCBibGVuZGluZyBjb25mZXJlbmNlXG4qKiEgUGxlYXNlIHVwZGF0ZSB5b3VyIFpvb20gYXBwbGljYXRpb24gdG8gam9pbiB0aGUgY29uZmVyZW5jZSAhKipcbkNsaWNrIHRoaXMgbGluayB0byB1cGRhdGUgaHR0cHM6Ly96b29tLnVzL2Rvd25sb2FkXG5JbmZvIGZvciB0aGUgY29uZmVyZW5jZSBmb3IgcmVmZXJlbmNlXG5odHRwczovL3d3dy5zY3lwLmNvbS95cGJsZW5kaW5nY29uZmVyZW5jZS9cblxuRGF0ZXNcbkphbnVhcnkgMTUtMTcsIDIwMjFcblxuU2NoZWR1bGVcbioqISBab29tIGxpbmtzIGFyZSBkaWZmZXJlbnQgZm9yIGVhY2ggZGF5ICEqKlxuXG5GcmlkYXlcbjc6MDAgcG0g4oCUIDc6MjUgcG0gUGFyZW50cyAmIFNlcnZpbmcgT25lc-KAmSBUaW1lIChDb21iaW5lKVxuNzozMCBwbSDigJQgOTowMCBwbSBTZXNzaW9uIE9uZTogSnIuIEhpZ2gg4oCUIEhpZ2ggU2Nob29sIHNlcGFyYXRlXG4qKiEgSnVuaW9yIEhpZ2ggQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODYwMTg0MDc5Nzhcbk1lZXRpbmcgSUQ6IDg2MCAxODQwIDc5NzhcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cbioqISBIaWdoIFNjaG9vbCBDb25mZXJlbmNlICEqKlxuaHR0cHM6Ly91czAyd2ViLnpvb20udXMvai84NDc0ODI4NTQ2NFxuTWVldGluZyBJRDogODQ3IDQ4MjggNTQ2NFxuRGlhbCBieSB5b3VyIHBob25lOiA2NjktOTAwLTY4MzNcblxuU2F0dXJkYXlcbjEwOjAwIGFtIOKAlCAxMTozMCBhbSBTZXNzaW9uIFR3bzogSnIuIEhpZ2gg4oCUIEhpZ2ggU2Nob29sIHNlcGFyYXRlXG43OjMwIHBtIOKAlCA5OjAwIHBtIFNlc3Npb24gVGhyZWU6IEpyLiBIaWdoIOKAlCBIaWdoIFNjaG9vbCBzZXBhcmF0ZVxuKiohIEp1bmlvciBIaWdoIENvbmZlcmVuY2UgISoqXG5odHRwczovL3VzMDJ3ZWIuem9vbS51cy9qLzg2MDE4NDA3OTc4XG5NZWV0aW5nIElEOiA4NjAgMTg0MCA3OTc4XG5EaWFsIGJ5IHlvdXIgcGhvbmU6IDY2OS05MDAtNjgzM1xuXG4qKiEgSGlnaCBTY2hvb2wgQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODQ3NDgyODU0NjRcbk1lZXRpbmcgSUQ6IDg0NyA0ODI4IDU0NjRcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cblxuTG9yZOKAmXMgRGF5XG45OjMwIGFtIOKAlCA5OjU1IGFtIOKAlCBQYXJlbnRzICYgU2VydmluZyBPbmVz4oCZIFRpbWUgKENvbWJpbmUpXG4xMDowMCBhbSDigJQgMTE6MzAgYW0gU2Vzc2lvbiBGb3VyOiBKci4gSGlnaCAmIEhpZ2ggU2Nob29sIEJyb3RoZXJzIOKAlFxuSnIuIEhpZ2ggJiBIaWdoIFNjaG9vbCBTaXN0ZXJzIHNlcGFyYXRlXG5cbioqISBCcm90aGVycyBDb25mZXJlbmNlICEqKlxuaHR0cHM6Ly91czAyd2ViLnpvb20udXMvai84NjAxODQwNzk3OFxuTWVldGluZyBJRDogODYwIDE4NDAgNzk3OFxuRGlhbCBieSB5b3VyIHBob25lOiA2NjktOTAwLTY4MzNcblxuKiohIFNpc3RlcnMgQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODQ3NDgyODU0NjRcbk1lZXRpbmcgSUQ6IDg0NyA0ODI4IDU0NjRcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cbkZvciB0aGUgYWN0aXZpdHkgZ3JvdXAgdGltZXMsIHdlIHdpbGwgbGFiZWwgdGhlIGJyZWFrb3V0IHJvb21zIGJ5IGxvY2FsaXR5IHNvIHRoYXQgZWFjaCBwZXJzb24gbWF5IGpvaW4gdGhlaXIgcmVzcGVjdGl2ZSBncm91cC4gXG5cblRoZSBncm91cHMgd2lsbCByZW1haW4gdGhlIHNhbWUgZm9yIHRoZSBlbnRpcmUgY29uZmVyZW5jZS4gVGhlIGFjdGl2aXR5IGdyb3VwIHRpbWVzIHdpbGwgYmUgZm9yIDE1IHRvIDIwIG1pbnV0ZXMgcmlnaHQgYWZ0ZXIgZWFjaCBtZXNzYWdlLlxuQnJlYWtvdXQgcm9vbXMsIFBsZWFzZSBjaGVjayB0byBzZWUgd2hpY2ggYnJlYWtvdXQgcm9vbXMgeW91IHdpbGwgYmUgaW4sIEZvciBleGFtcGxlLCAxMnRoLWdyYWRlIGJyb3RoZXJzIGZyb20gTEEgd2lsbCBiZSBpbiBIUy1Ccm9zIDQiLCJjb2xvciI6NDQzNzM3NywiaW1hZ2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuc2N5cC5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvSkhCLmpwZWcifX0seyJjb2xvciI6bnVsbCwiaW1hZ2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuc2N5cC5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvSFNCLmpwZWcifX1dfX1dfQ",
+          "date": "1776295666"
+        },
+        {
+          "title": ">Discohook | A message and embed generator for Dis",
+          "url": "https://discohook.org/?message=eyJtZXNzYWdlIjp7ImNvbnRlbnQiOiJQbGVhc2UgcmVhZCIsImVtYmVkcyI6W3sidGl0bGUiOiJTY2hlZHVsZSIsImRlc2NyaXB0aW9uIjoiSGkgZXZlcnlvbmUsIGhlcmUgaXMgdGhlIHNjaGVkdWxlIGZvciB0b2RheVxuKipMaW5rIHRvIHRoZSBjb25mZXJlbmNlKipcbioqWm9vbSBMaW5rOiBodHRwczovL3VzMDJ3ZWIuem9vbS51cy9qLzg3MTUyMjM5NjI5XG5NZWV0aW5nIElEOjg3MSA1MjIzIDk2MjlcbkRpYWwgYnkgeW91ciBwaG9uZTogKzEgMzQ2IDI0OCA3Nzk5KipcblxuU2F0dXJkYXlcbj4gOTowMCDigJMgOTo0NSBhbSBTZXJ2aW5nIE9uZeKAmXMgVGltZSAoc2VwYXJhdGUgYnkgY29uZmVyZW5jZSkgXG4-IDEwOjMwIOKAkyAxMTozMCBhbSBTZWNvbmQgTWVldGluZ1xuPiAxMTozMCDigJMgMTE6NDUgYW0gR3JvdXAgVGltZSAoZ3JvdXBzIGFycmFuZ2VkIGJ5IGVhY2ggbG9jYWxpdHkgb3IgY2x1c3RlciBvZiBsb2NhbGl0aWVzKVxuR3JvdXAgdGltZSB3aWxsIGJlIGhlbGQgaW4gPCM3MjkwNDI0NTA1MTczMjc5MDM-XG5cbj4gNDowMCDigJMgNTowMCBwbSBBZnRlcm5vb24gQWN0aXZpdHkgKHNlcGFyYXRlIGJ5IGNvbmZlcmVuY2UpXG5BcyBmYXIgYXMgYWN0aXZpdGllcyBnbywgSSBoYXZlIG5vIHByZWZlcmVuY2UsIEkgYW0gb3BlbiB0byBhbnl0aGluZy4gV2UgZG8gaGF2ZSB0aGUgb3B0aW9uIHRvIHBsYXkgXG5gTWluZWNyYWZ0YFxuYEFtb25nIHVzYFxuZXRjLlxuXG4-IDc6MzAg4oCTIDg6MzAgcG0gIFRoaXJkIE1lZXRpbmcg4oCUIE1lc3NhZ2UgVGhyZWVcbj4gODozMCDigJMgODo0NSBwbSAgICBHcm91cCBUaW1lIChncm91cHMgYXJyYW5nZWQgYnkgZWFjaCBsb2NhbGl0eSBvciBjbHVzdGVyIG9mIGxvY2FsaXRpZXMpXG5BZ2FpbiwgaXQgd2lsbCBiZSBpbiA8IzcyOTA0MjQ1MDUxNzMyNzkwMz5cblxuSG9wZSB0byBzZWUgeW91IGFsbCB0b2RheSIsImNvbG9yIjo0NDM3Mzc3LCJmb290ZXIiOnsidGV4dCI6IiJ9LCJ0aW1lc3RhbXAiOiIyMDIwLTEwLTI0VDE2OjU5OjAwLjAwMFoifV19fQ",
+          "date": "1776295666"
+        },
+        {
+          "title": ">Discohook</A>",
+          "url": "https://discohook.org/?data=eyJtZXNzYWdlcyI6W3siZGF0YSI6eyJjb250ZW50IjoiUGxlYXNlIHJlYWQiLCJlbWJlZHMiOlt7InRpdGxlIjoiWVAgQ29uZmVyZW5jZSIsImRlc2NyaXB0aW9uIjoiSGkgZXZlcnlvbmUgaGVyZSBpcyB0aGUgc2NoZWR1bGUgZm9yIHRoZSB5cCBibGVuZGluZyBjb25mZXJlbmNlXG4qKiEgUGxlYXNlIHVwZGF0ZSB5b3VyIFpvb20gYXBwbGljYXRpb24gdG8gam9pbiB0aGUgY29uZmVyZW5jZSAhKipcbkNsaWNrIHRoaXMgbGluayB0byB1cGRhdGUgaHR0cHM6Ly96b29tLnVzL2Rvd25sb2FkXG5JbmZvIGZvciB0aGUgY29uZmVyZW5jZSBmb3IgcmVmZXJlbmNlXG5odHRwczovL3d3dy5zY3lwLmNvbS95cGJsZW5kaW5nY29uZmVyZW5jZS9cblxuRGF0ZXNcbkphbnVhcnkgMTUtMTcsIDIwMjFcblxuU2NoZWR1bGVcbioqISBab29tIGxpbmtzIGFyZSBkaWZmZXJlbnQgZm9yIGVhY2ggZGF5ICEqKlxuXG5GcmlkYXlcbjc6MDAgcG0g4oCUIDc6MjUgcG0gUGFyZW50cyAmIFNlcnZpbmcgT25lc-KAmSBUaW1lIChDb21iaW5lKVxuNzozMCBwbSDigJQgOTowMCBwbSBTZXNzaW9uIE9uZTogSnIuIEhpZ2gg4oCUIEhpZ2ggU2Nob29sIHNlcGFyYXRlXG4qKiEgSnVuaW9yIEhpZ2ggQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODYwMTg0MDc5Nzhcbk1lZXRpbmcgSUQ6IDg2MCAxODQwIDc5NzhcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cbioqISBIaWdoIFNjaG9vbCBDb25mZXJlbmNlICEqKlxuaHR0cHM6Ly91czAyd2ViLnpvb20udXMvai84NDc0ODI4NTQ2NFxuTWVldGluZyBJRDogODQ3IDQ4MjggNTQ2NFxuRGlhbCBieSB5b3VyIHBob25lOiA2NjktOTAwLTY4MzNcblxuU2F0dXJkYXlcbjEwOjAwIGFtIOKAlCAxMTozMCBhbSBTZXNzaW9uIFR3bzogSnIuIEhpZ2gg4oCUIEhpZ2ggU2Nob29sIHNlcGFyYXRlXG43OjMwIHBtIOKAlCA5OjAwIHBtIFNlc3Npb24gVGhyZWU6IEpyLiBIaWdoIOKAlCBIaWdoIFNjaG9vbCBzZXBhcmF0ZVxuKiohIEp1bmlvciBIaWdoIENvbmZlcmVuY2UgISoqXG5odHRwczovL3VzMDJ3ZWIuem9vbS51cy9qLzg2MDE4NDA3OTc4XG5NZWV0aW5nIElEOiA4NjAgMTg0MCA3OTc4XG5EaWFsIGJ5IHlvdXIgcGhvbmU6IDY2OS05MDAtNjgzM1xuXG4qKiEgSGlnaCBTY2hvb2wgQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODQ3NDgyODU0NjRcbk1lZXRpbmcgSUQ6IDg0NyA0ODI4IDU0NjRcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cblxuTG9yZOKAmXMgRGF5XG45OjMwIGFtIOKAlCA5OjU1IGFtIOKAlCBQYXJlbnRzICYgU2VydmluZyBPbmVz4oCZIFRpbWUgKENvbWJpbmUpXG4xMDowMCBhbSDigJQgMTE6MzAgYW0gU2Vzc2lvbiBGb3VyOiBKci4gSGlnaCAmIEhpZ2ggU2Nob29sIEJyb3RoZXJzIOKAlFxuSnIuIEhpZ2ggJiBIaWdoIFNjaG9vbCBTaXN0ZXJzIHNlcGFyYXRlXG5cbioqISBCcm90aGVycyBDb25mZXJlbmNlICEqKlxuaHR0cHM6Ly91czAyd2ViLnpvb20udXMvai84NjAxODQwNzk3OFxuTWVldGluZyBJRDogODYwIDE4NDAgNzk3OFxuRGlhbCBieSB5b3VyIHBob25lOiA2NjktOTAwLTY4MzNcblxuKiohIFNpc3RlcnMgQ29uZmVyZW5jZSAhKipcbmh0dHBzOi8vdXMwMndlYi56b29tLnVzL2ovODQ3NDgyODU0NjRcbk1lZXRpbmcgSUQ6IDg0NyA0ODI4IDU0NjRcbkRpYWwgYnkgeW91ciBwaG9uZTogNjY5LTkwMC02ODMzXG5cbkZvciB0aGUgYWN0aXZpdHkgZ3JvdXAgdGltZXMsIHdlIHdpbGwgbGFiZWwgdGhlIGJyZWFrb3V0IHJvb21zIGJ5IGxvY2FsaXR5IHNvIHRoYXQgZWFjaCBwZXJzb24gbWF5IGpvaW4gdGhlaXIgcmVzcGVjdGl2ZSBncm91cC4gXG5cblRoZSBncm91cHMgd2lsbCByZW1haW4gdGhlIHNhbWUgZm9yIHRoZSBlbnRpcmUgY29uZmVyZW5jZS4gVGhlIGFjdGl2aXR5IGdyb3VwIHRpbWVzIHdpbGwgYmUgZm9yIDE1IHRvIDIwIG1pbnV0ZXMgcmlnaHQgYWZ0ZXIgZWFjaCBtZXNzYWdlLlxuQnJlYWtvdXQgcm9vbXMsIFBsZWFzZSBjaGVjayB0byBzZWUgd2hpY2ggYnJlYWtvdXQgcm9vbXMgeW91IHdpbGwgYmUgaW4sIEZvciBleGFtcGxlLCAxMnRoLWdyYWRlIGJyb3RoZXJzIGZyb20gTEEgd2lsbCBiZSBpbiBIUy1Ccm9zIDQiLCJjb2xvciI6NDQzNzM3NywiaW1hZ2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuc2N5cC5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvSkhCLmpwZWcifX0seyJjb2xvciI6bnVsbCwiaW1hZ2UiOnsidXJsIjoiaHR0cHM6Ly93d3cuc2N5cC5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjEvMDEvSFNCLmpwZWcifX1dfX1dfQ",
+          "date": "1776299428"
+        },
+        {
+          "title": ">Visions of the Future</A>",
+          "url": "http://www.jpl.nasa.gov/visions-of-the-future/",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Watch Anime Online, Watch English Anime Online Su",
+          "url": "https://9anime.to/anime",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Welcome To Big Horn Canyon Ranch. | Southern Cali",
+          "url": "http://bighorncanyonranch.com/",
+          "date": "1776295666"
+        },
+        {
+          "title": ">Hymn: My God, my Portion</A>",
+          "url": "https://www.hymnal.net/en/hymn/nt/600",
+          "date": "1554002233"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": "Programming",
+      "children": []
+    },
+    "Hobby": {
+      "name": "Hobby",
+      "description": "Hobbies and interests",
+      "keywords": [
+        "archery",
+        "3d print",
+        "cook",
+        "recipe",
+        "travel",
+        "planner",
+        "outdoor",
+        "camping"
+      ],
+      "examples": [
+        {
+          "title": ">Best Sweet Potato Gratin Recipe - How To Make Swe",
+          "url": "https://www.delish.com/cooking/recipe-ideas/a41802674/sweet-potato-gratin-recipe/",
+          "date": "1699239287"
+        }
+      ],
+      "confidence": 0.1,
+      "parent": null,
+      "children": [
+        "Outdoor",
+        "Creative"
+      ]
+    },
+    "Outdoor": {
+      "name": "Outdoor",
+      "description": "Outdoor activities",
+      "keywords": [
+        "camping",
+        "hiking",
+        "fishing",
+        "outdoor",
+        "nature"
+      ],
+      "examples": [
+        {
+          "title": ">Hymn: Once by nature we were dead in sin</A>",
+          "url": "https://www.hymnal.net/en/hymn/h/1232",
+          "date": "1625283620"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1776299896"
+        },
+        {
+          "title": ">Hymn: Once by nature we were dead in sin</A>",
+          "url": "https://www.hymnal.net/en/hymn/h/1232",
+          "date": "1776301544"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1614052921"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1775677461"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1775764097"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1775865234"
+        },
+        {
+          "title": ">Pnuma Outdoors | Innovative Hunting Gear &amp; Ap",
+          "url": "https://pnumaoutdoors.com/",
+          "date": "1776295671"
+        }
+      ],
+      "confidence": 0.7999999999999999,
+      "parent": "Hobby",
+      "children": []
+    },
+    "Creative": {
+      "name": "Creative",
+      "description": "Creative hobbies",
+      "keywords": [
+        "3d print",
+        "art",
+        "craft",
+        "design",
+        "diy",
+        "github",
+        "amazon"
+      ],
+      "examples": [
+        {
+          "title": ">Shopping Cart - BisectHosting</A>",
+          "url": "https://www.bisecthosting.com/clients/cart.php?a=confproduct&i=0",
+          "date": "1776295666"
+        },
+        {
+          "title": ">https://chucksguides.com/aircraft/dcs/fa-18c/</A>",
+          "url": "https://chucksguides.com/aircraft/dcs/fa-18c/",
+          "date": "1677292743"
+        },
+        {
+          "title": ">Hymn: From my heart comes a melody</A>",
+          "url": "https://www.hymnal.net/en/hymn/ns/238",
+          "date": "1621232838"
+        },
+        {
+          "title": ">Alamo Music - Shopping Cart</A>",
+          "url": "https://www.alamomusic.com/cart.php",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Shopping Cart | Music &amp; Arts</A>",
+          "url": "https://www.musicarts.com/cart",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Design Principles | Android Developers</A>",
+          "url": "http://developer.android.com/design/get-started/principles.html",
+          "date": "1391302206"
+        },
+        {
+          "title": ">Coding for SSDs – Part 1: Introduction and Table ",
+          "url": "http://codecapsule.com/2014/02/12/coding-for-ssds-part-1-introduction-and-table-of-contents/",
+          "date": "1393261364"
+        },
+        {
+          "title": ">TrackEye : Real-Time Tracking Of Human Eyes Using",
+          "url": "http://www.codeproject.com/Articles/26897/TrackEye-Real-Time-Tracking-Of-Human-Eyes-Using-a",
+          "date": "1368056439"
+        },
+        {
+          "title": ">Shopping Cart - BisectHosting</A>",
+          "url": "https://www.bisecthosting.com/clients/cart.php?a=confproduct&i=0",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Shopping Cart - BisectHosting</A>",
+          "url": "https://www.bisecthosting.com/clients/cart.php?a=confproduct&i=0",
+          "date": "1775764097"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": "Hobby",
+      "children": []
+    },
+    "Reading": {
+      "name": "Reading",
+      "description": "Reading and educational resources",
+      "keywords": [
+        "book",
+        "library",
+        "wikipedia",
+        "dictionary",
+        "theology",
+        "study",
+        "education",
+        "cook",
+        "github"
+      ],
+      "examples": [
+        {
+          "title": ">Radical 184 - Wikipedia</A>",
+          "url": "https://en.wikipedia.org/wiki/Radical_184",
+          "date": "1697857467"
+        },
+        {
+          "title": ">Responsibility, Safety Skills, Knowledge, and Inv",
+          "url": "https://www.hunter-ed.com/california/studyGuide/Responsibility-Safety-Skills-Knowledge-and-Involvement/20100501_66818/",
+          "date": "1776295666"
+        },
+        {
+          "title": ">Reads</A>",
+          "url": "http://www.openculture.com/free_ebooks",
+          "date": "1776299896"
+        },
+        {
+          "title": ">Deus Ex: Human Revolution - Graphics Study - Adri",
+          "url": "http://www.adriancourreges.com/blog/2015/03/10/deus-ex-human-revolution-graphics-study/",
+          "date": "1426130768"
+        },
+        {
+          "title": ">Android Cookbook: Home</A>",
+          "url": "http://androidcookbook.com/home.seam",
+          "date": "1399304141"
+        },
+        {
+          "title": ">The C Library Reference Guide</A>",
+          "url": "http://www.acm.uiuc.edu/webmonkeys/book/c_guide/",
+          "date": "1363471343"
+        },
+        {
+          "title": ">Chapter 3 R Basics | Introduction to Data Science",
+          "url": "https://rafalab.github.io/dsbook/r-basics.html#case-study-us-gun-murders",
+          "date": "1571112135"
+        },
+        {
+          "title": ">Octree - Wikipedia, the free encyclopedia</A>",
+          "url": "http://en.wikipedia.org/wiki/Octree",
+          "date": "1428289862"
+        },
+        {
+          "title": ">Code School - Try Git</A>",
+          "url": "http://try.github.io//levels/1/challenges/1",
+          "date": "1382245847"
+        },
+        {
+          "title": ">GitHub · Social Coding</A>",
+          "url": "https://github.com/",
+          "date": "1356665645"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": null,
+      "children": []
+    },
+    "Shopping": {
+      "name": "Shopping",
+      "description": "Shopping and retail",
+      "keywords": [
+        "amazon",
+        "ebay",
+        "shopping",
+        "store",
+        "electronics",
+        "monitor",
+        "keyboard"
+      ],
+      "examples": [
+        {
+          "title": ">Amazon.com: Online Shopping for Electronics, Appa",
+          "url": "https://smile.amazon.com/",
+          "date": "1531587744"
+        },
+        {
+          "title": ">Amazon.com: Online Shopping for Electronics, Appa",
+          "url": "https://smile.amazon.com/",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Store | JBK Bowstrings</A>",
+          "url": "https://jbkstrings.com/store/",
+          "date": "1776299896"
+        },
+        {
+          "title": ">Amazon.com: Online Shopping for Electronics, Appa",
+          "url": "https://smile.amazon.com/",
+          "date": "1776300330"
+        },
+        {
+          "title": ">Amazon.com: Online Shopping for Electronics, Appa",
+          "url": "https://smile.amazon.com/",
+          "date": "1776301544"
+        },
+        {
+          "title": ">Sound Feelings Publishing</A>",
+          "url": "https://stores.modularmarket.com/soundfeel/basket.php?retain_errors=Y&retain_notices=Y",
+          "date": "1776300331"
+        },
+        {
+          "title": ">ASUS PG259QN eSports 24.5&quot; Full HD 360Hz HDM",
+          "url": "https://www.microcenter.com/product/628170/asus-pg259qn-esports-245-full-hd-360hz-hdmi-dp-g-sync-hdr-ips-led-gaming-monitor_Hatchfeed?storeid=101",
+          "date": "1776300341"
+        },
+        {
+          "title": ">ASUS PG259QN eSports 24.5&quot; Full HD 360Hz HDM",
+          "url": "https://www.microcenter.com/product/628170/asus-pg259qn-esports-245-full-hd-360hz-hdmi-dp-g-sync-hdr-ips-led-gaming-monitor_Hatchfeed?storeid=101",
+          "date": "1776300336"
+        },
+        {
+          "title": ">ASUS PG259QN eSports 24.5&quot; Full HD 360Hz HDM",
+          "url": "https://www.microcenter.com/product/628170/asus-pg259qn-esports-245-full-hd-360hz-hdmi-dp-g-sync-hdr-ips-led-gaming-monitor_Hatchfeed?storeid=101",
+          "date": "1776300330"
+        },
+        {
+          "title": ">ASUS PG259QN eSports 24.5&quot; Full HD 360Hz HDM",
+          "url": "https://www.microcenter.com/product/628170/asus-pg259qn-esports-245-full-hd-360hz-hdmi-dp-g-sync-hdr-ips-led-gaming-monitor_Hatchfeed?storeid=101",
+          "date": "1776295666"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": null,
+      "children": [
+        "Electronics"
+      ]
+    },
+    "Electronics": {
+      "name": "Electronics",
+      "description": "Electronics shopping",
+      "keywords": [
+        "electronics",
+        "monitor",
+        "keyboard",
+        "mouse",
+        "hardware",
+        "gadgets"
+      ],
+      "examples": [
+        {
+          "title": ">Flashquark – Mechanical Keyboard Supplies | Flash",
+          "url": "https://flashquark.com/",
+          "date": "1775764097"
+        },
+        {
+          "title": ">Keyboards</A>",
+          "url": "https://www.hunter-ed.com/california/hunting_license/",
+          "date": "1776299428"
+        },
+        {
+          "title": ">Flashquark – Mechanical Keyboard Supplies | Flash",
+          "url": "https://flashquark.com/",
+          "date": "1776300330"
+        },
+        {
+          "title": ">Flashquark – Mechanical Keyboard Supplies | Flash",
+          "url": "https://flashquark.com/",
+          "date": "1776301544"
+        },
+        {
+          "title": ">Flashquark – Mechanical Keyboard Supplies | Flash",
+          "url": "https://flashquark.com/",
+          "date": "1774642201"
+        }
+      ],
+      "confidence": 0.5,
+      "parent": "Shopping",
+      "children": []
+    },
+    "Entertainment": {
+      "name": "Entertainment",
+      "description": "Entertainment and media",
+      "keywords": [
+        "anime",
+        "manga",
+        "game",
+        "netflix",
+        "youtube",
+        "twitch",
+        "streaming"
+      ],
+      "examples": [
+        {
+          "title": ">Crunchyroll - Watch Popular Anime &amp; Read Mang",
+          "url": "https://www.crunchyroll.com/",
+          "date": "1689741369"
+        }
+      ],
+      "confidence": 0.1,
+      "parent": null,
+      "children": [
+        "Gaming",
+        "Streaming"
+      ]
+    },
+    "Gaming": {
+      "name": "Gaming",
+      "description": "Gaming resources",
+      "keywords": [
+        "game",
+        "gaming",
+        "steam",
+        "epic",
+        "gog",
+        "recipe"
+      ],
+      "examples": [
+        {
+          "title": ">Gamepad Tester - Check Controllers and Joysticks ",
+          "url": "https://hardwaretester.com/gamepad",
+          "date": "1775764097"
+        },
+        {
+          "title": ">Batsu Game – Complete Collection | Team Gaki</A>",
+          "url": "https://www.teamgaki.com/batsu-game-complete-collection/",
+          "date": "1499384245"
+        },
+        {
+          "title": ">Batsu Game – Complete Collection | Team Gaki</A>",
+          "url": "https://www.teamgaki.com/batsu-game-complete-collection/",
+          "date": "1459377216"
+        },
+        {
+          "title": ">Fluid Simulation for Video Games (part 1) | Intel",
+          "url": "https://software.intel.com/en-us/articles/fluid-simulation-for-video-games-part-1/",
+          "date": "1423635168"
+        },
+        {
+          "title": ">Game Programming Patterns</A>",
+          "url": "http://gameprogrammingpatterns.com/",
+          "date": "1398267976"
+        },
+        {
+          "title": ">Beginning Game Programming with C# | Coursera</A>",
+          "url": "https://www.coursera.org/course/gameprogramming",
+          "date": "1384728716"
+        },
+        {
+          "title": ">Git Source Control Provider Plugin - Epic Wiki</A",
+          "url": "https://wiki.unrealengine.com/Git_Source_Control_Provider_Plugin",
+          "date": "1437717009"
+        },
+        {
+          "title": ">Batsu Game – Complete Collection | Team Gaki</A>",
+          "url": "https://www.teamgaki.com/batsu-game-complete-collection/",
+          "date": "1776300330"
+        },
+        {
+          "title": ">Gamepad Tester - Check Controllers and Joysticks ",
+          "url": "https://hardwaretester.com/gamepad",
+          "date": "1776300330"
+        },
+        {
+          "title": ">Fluid Simulation for Video Games (part 1) | Intel",
+          "url": "https://software.intel.com/en-us/articles/fluid-simulation-for-video-games-part-1/",
+          "date": "1776301544"
+        }
+      ],
+      "confidence": 1.0,
+      "parent": "Entertainment",
+      "children": []
+    },
+    "Streaming": {
+      "name": "Streaming",
+      "description": "Streaming services",
+      "keywords": [
+        "netflix",
+        "youtube",
+        "twitch",
+        "streaming",
+        "hulu",
+        "disney"
+      ],
+      "examples": [
+        {
+          "title": ">Twitch</A>",
+          "url": "https://www.twitch.tv/",
+          "date": "1639896923"
+        },
+        {
+          "title": ">Twitch</A>",
+          "url": "http://www.twitch.tv/",
+          "date": "1774642201"
+        },
+        {
+          "title": ">Netflix</A>",
+          "url": "https://www.netflix.com/browse",
+          "date": "1393392280"
+        },
+        {
+          "title": ">Itzhak Perlman and Friends | Walt Disney Concert ",
+          "url": "https://www.laphil.com/events/performances/3012/2024-11-06/itzhak-perlman-and-friends",
+          "date": "1720482959"
+        },
+        {
+          "title": ">Netflix</A>",
+          "url": "https://www.netflix.com/browse",
+          "date": "1776300330"
+        },
+        {
+          "title": ">Twitch</A>",
+          "url": "http://www.twitch.tv/",
+          "date": "1776300330"
+        },
+        {
+          "title": ">YouTube</A>",
+          "url": "https://www.youtube.com/",
+          "date": "1776300330"
+        }
+      ],
+      "confidence": 0.7,
+      "parent": "Entertainment",
+      "children": []
+    },
+    "Uncategorized": {
+      "name": "Uncategorized",
+      "description": "Bookmarks that don't fit other categories",
+      "keywords": [],
+      "examples": [],
+      "confidence": 0.0,
+      "parent": null,
+      "children": []
+    }
+  },
+  "category_rules": {
+    "Gaming": [
+      "game",
+      "recipe"
+    ],
+    "Languages": [
+      "anime",
+      "python",
+      "archery"
+    ],
+    "Web Development": [
+      "vue",
+      "movie",
+      "anime"
+    ],
+    "Shopping": [
+      "amazon"
+    ],
+    "Streaming": [
+      "twitch",
+      "netflix",
+      "youtube"
+    ],
+    "Entertainment": [
+      "anime",
+      "manga"
+    ],
+    "Reading": [
+      "wikipedia",
+      "study",
+      "cook",
+      "github"
+    ],
+    "Programming": [
+      "github"
+    ],
+    "Creative": [
+      "amazon"
+    ],
+    "Hobby": [
+      "cook",
+      "recipe"
+    ]
+  },
+  "total_bookmarks": 261,
+  "last_learned": "2026-04-16T18:58:40.001781",
+  "state_version": "2.0"
+}
